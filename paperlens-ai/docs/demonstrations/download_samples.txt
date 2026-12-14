@@ -1,0 +1,20 @@
+# Sample source download / verification log
+# generated 2026-12-07T12:09:21Z
+
+$ python scripts/download_samples.py --check
+[OK ] kitsune_2018.pdf <- https://arxiv.org/pdf/1802.09089 (HTTP 200)
+[OK ] lstm_feature_embedding_2019.pdf <- https://arxiv.org/pdf/1911.11552 (HTTP 200)
+[OK ] ensemble_unsw_nb15_2022.pdf <- https://arxiv.org/pdf/2205.06177 (HTTP 200)
+[OK ] ensemble_nsl_kdd_2020.pdf <- https://arxiv.org/pdf/2001.11936 (HTTP 200)
+[OK ] cross_dataset_generalization_2024.pdf <- https://arxiv.org/pdf/2402.10974 (HTTP 200)
+
+All sample papers available in data/sample_papers.
+
+$ ls -l data/sample_papers
+total 8720
+-rw-r--r-- 1 malle 197609 1776626 Dec  7 17:13 cross_dataset_generalization_2024.pdf
+-rw-r--r-- 1 malle 197609    1797 Dec  7 17:13 download_manifest.json
+-rw-r--r-- 1 malle 197609  550609 Dec  7 17:13 ensemble_nsl_kdd_2020.pdf
+-rw-r--r-- 1 malle 197609 1332963 Dec  7 17:13 ensemble_unsw_nb15_2022.pdf
+-rw-r--r-- 1 malle 197609 4384530 Dec  7 17:13 kitsune_2018.pdf
+-rw-r--r-- 1 malle 197609  869001 Dec  7 17:13 lstm_feature_embedding_2019.pdf

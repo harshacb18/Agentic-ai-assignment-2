@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # The suite is fully offline: deterministic hashing embeddings and the mock LLM.
+      EMBEDDING_BACKEND: hashing
+      LLM_PROVIDER: mock
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install CPU-only PyTorch
+        run: pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Byte-compile the project
+        run: python -m compileall -q agents components config pages rag schemas services workflows scripts app.py
+
+      - name: Run the test suite
+        run: python -m pytest -q
+
+      - name: Verify the demonstration scenarios (offline)
+        run: python scripts/run_demo.py --hashing
+
+      - name: Upload generated demonstration artefacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: demo-artefacts
+          path: docs/demonstrations/generated/
+          if-no-files-found: warn
+
+  compose-config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate docker-compose.yml
+        run: docker compose config -q

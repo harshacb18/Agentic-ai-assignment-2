@@ -1,0 +1,37 @@
+services:
+  paperlens:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: paperlens-ai:local
+    container_name: paperlens-ai
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      # Deterministic offline engine by default; override with .env for a hosted model.
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_MODEL: ${LLM_MODEL:-}
+      EMBEDDING_BACKEND: ${EMBEDDING_BACKEND:-sentence-transformers}
+      DATA_DIR: /app/data
+      CHROMA_DIR: /app/data/chroma
+      UPLOAD_DIR: /app/data/uploads
+      PAPERLENS_DB: /app/data/paperlens.db
+      MAX_REVISIONS: ${MAX_REVISIONS:-3}
+      MAX_RETRIEVAL_ATTEMPTS: ${MAX_RETRIEVAL_ATTEMPTS:-3}
+    volumes:
+      # Persist documents, ChromaDB vectors, SQLite metadata and the model cache.
+      - paperlens-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+volumes:
+  paperlens-data:
+    driver: local

@@ -1,0 +1,32 @@
+# ---- secrets / local config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ---- python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python*/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# ---- runtime data (documents, vectors, database, model cache, logs)
+data/uploads/
+data/chroma/
+data/runtime/
+data/*.db
+data/*.db-*
+data/sample_papers/*.pdf
+data/sample_papers/download_manifest.json
+
+# ---- OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-12-07",
+  "note": "Genuine open-access papers. PDFs are NOT bundled in the repository; scripts/download_samples.py fetches them from the original source. Metadata below was taken from the arXiv abstract pages on 2026-12-07.",
+  "papers": [
+    {
+      "paper_id": "arxiv-1802.09089",
+      "title": "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection",
+      "authors": ["Yisroel Mirsky", "Tomer Doitshman", "Yuval Elovici", "Asaf Shabtai"],
+      "year": 2018,
+      "doi": "10.48550/arXiv.1802.09089",
+      "source_url": "https://arxiv.org/abs/1802.09089",
+      "pdf_url": "https://arxiv.org/pdf/1802.09089",
+      "license": "arXiv.org perpetual non-exclusive licence (see source URL). Not bundled; download from source.",
+      "local_filename": "kitsune_2018.pdf",
+      "relevance": "Unsupervised ensemble of autoencoders (KitNET), online detection; evaluates on its own traffic captures and NSL-KDD comparisons."
+    },
+    {
+      "paper_id": "arxiv-1911.11552",
+      "title": "Network Intrusion Detection based on LSTM and Feature Embedding",
+      "authors": ["Hyeokmin Gwon", "Chungjun Lee", "Rakun Keum", "Heeyoul Choi"],
+      "year": 2019,
+      "doi": "10.48550/arXiv.1911.11552",
+      "source_url": "https://arxiv.org/abs/1911.11552",
+      "pdf_url": "https://arxiv.org/pdf/1911.11552",
+      "license": "arXiv.org perpetual non-exclusive licence (see source URL). Not bundled; download from source.",
+      "local_filename": "lstm_feature_embedding_2019.pdf",
+      "relevance": "Supervised LSTM with categorical embeddings on UNSW-NB15; reports 99.72% binary accuracy."
+    },
+    {
+      "paper_id": "arxiv-2205.06177",
+      "title": "Ensemble Classifier Design Tuned to Dataset Characteristics for Network Intrusion Detection",
+      "authors": ["Zeinab Zoghi", "Gursel Serpen"],
+      "year": 2022,
+      "doi": "10.48550/arXiv.2205.06177",
+      "source_url": "https://arxiv.org/abs/2205.06177",
+      "pdf_url": "https://arxiv.org/pdf/2205.06177",
+      "license": "arXiv.org perpetual non-exclusive licence (see source URL). Not bundled; download from source.",
+      "local_filename": "ensemble_unsw_nb15_2022.pdf",
+      "relevance": "Balanced bagging / XGBoost / RF-HDDT ensemble on UNSW-NB15, addressing class imbalance and overlap."
+    },
+    {
+      "paper_id": "arxiv-2001.11936",
+      "title": "An Autonomous Intrusion Detection System Using an Ensemble of Advanced Learners",
+      "authors": ["Amir Andalib", "Vahid Tabataba Vakili"],
+      "year": 2020,
+      "doi": "10.48550/arXiv.2001.11936",
+      "source_url": "https://arxiv.org/abs/2001.11936",
+      "pdf_url": "https://arxiv.org/pdf/2001.11936",
+      "license": "arXiv.org perpetual non-exclusive licence (see source URL). Not bundled; download from source.",
+      "local_filename": "ensemble_nsl_kdd_2020.pdf",
+      "relevance": "Parallel deep/ensemble learners on NSL-KDD; reports 87.28% (KDDTest+) and 76.61% (KDDTest-21) accuracy."
+    },
+    {
+      "paper_id": "arxiv-2402.10974",
+      "title": "On the Cross-Dataset Generalization of Machine Learning for Network Intrusion Detection",
+      "authors": ["Marco Cantone", "Claudio Marrocco", "Alessandro Bria"],
+      "year": 2024,
+      "doi": "10.48550/arXiv.2402.10974",
+      "source_url": "https://arxiv.org/abs/2402.10974",
+      "pdf_url": "https://arxiv.org/pdf/2402.10974",
+      "license": "arXiv.org perpetual non-exclusive licence (see source URL). Not bundled; download from source.",
+      "local_filename": "cross_dataset_generalization_2024.pdf",
+      "relevance": "Cross-dataset evaluation (CIC-IDS2017, CSE-CIC-IDS2018, LycoS) showing near-random cross-dataset accuracy; complements comparability warnings."
+    }
+  ]
+}

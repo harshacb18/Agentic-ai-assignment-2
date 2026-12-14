@@ -1,0 +1,373 @@
+{
+  "A": {
+    "run_id": "RUN-2cf393ca73",
+    "query": "Compare the detection methods, datasets and reported accuracy of the selected studies, and state whether their reported results are directly comparable.",
+    "workflow_status": "completed",
+    "routing": "APPROVE",
+    "provisional": false,
+    "revision_count": 0,
+    "retrieval_attempts": 1,
+    "evidence_count": 18,
+    "claims": 30,
+    "status_counts": {
+      "VERIFIED": 28,
+      "HUMAN_REVIEW_REQUIRED": 0,
+      "NOT_COMPARABLE": 0,
+      "CONTRADICTORY": 0,
+      "PARTIALLY_SUPPORTED": 2,
+      "UNSUPPORTED": 0
+    },
+    "rejected": [],
+    "corrected_claims": [],
+    "contradictions": [],
+    "not_comparable": [],
+    "human_reviews": [],
+    "verification_history": [
+      {
+        "iteration": 0,
+        "routing": "APPROVE",
+        "rejected": []
+      }
+    ],
+    "integrity": {
+      "passed": true,
+      "citations_checked": 18,
+      "invalid_evidence_ids": [],
+      "unsupported_numbers": [],
+      "unverified_claims": [],
+      "notes": []
+    },
+    "report_id": "RPT-e4c29b442e",
+    "report_provisional": false,
+    "duration_seconds": 0.85
+  },
+  "B": {
+    "run_id": "RUN-1ccea02441",
+    "query": "Which of the selected studies detects intrusions better, and can that be concluded from the reported accuracy?",
+    "workflow_status": "completed",
+    "routing": "APPROVE",
+    "provisional": false,
+    "revision_count": 1,
+    "retrieval_attempts": 1,
+    "evidence_count": 12,
+    "claims": 19,
+    "status_counts": {
+      "VERIFIED": 19,
+      "HUMAN_REVIEW_REQUIRED": 0,
+      "NOT_COMPARABLE": 0,
+      "CONTRADICTORY": 0,
+      "PARTIALLY_SUPPORTED": 0,
+      "UNSUPPORTED": 0
+    },
+    "rejected": [],
+    "corrected_claims": [
+      {
+        "claim_id": "CLM-1ccea024-001",
+        "text": "Accuracy of 99% on UNSW-NB15 and 98% on CIC-IDS2017 are reported under each paper's own experimental conditions. The higher value does not establish superiority, because results were obtained on different datasets (CIC-IDS2017, UNSW-NB15), so a higher value does not establish a better method. Direct superiority cannot be established from these reported results.",
+        "revised_from": "CLM-1ccea024-022"
+      }
+    ],
+    "contradictions": [],
+    "not_comparable": [],
+    "human_reviews": [],
+    "verification_history": [
+      {
+        "iteration": 0,
+        "routing": "REQUEST_REVISION",
+        "rejected": [
+          {
+            "claim_id": "CLM-1ccea024-022",
+            "status": "UNSUPPORTED",
+            "original": "Synthetic Study B \u2014 LSTM Sequence Model for Intrusion Detection is universally superior to Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection: it reports accuracy 99% versus 98%, proving it is the better method in all settings.",
+            "reason": "Superiority claim is not supported: a higher reported value does not establish that one method is better. Results were obtained on different datasets (CIC-IDS2017, UNSW-NB15), so a higher value does not establish a better method.",
+            "correction": "Accuracy of 99% on UNSW-NB15 and 98% on CIC-IDS2017 are reported under each paper's own experimental conditions. The higher value does not establish superiority, because results were obtained on different datasets (CIC-IDS2017, UNSW-NB15), so a higher value does not establish a better method. Direct superiority cannot be established from these reported results."
+          }
+        ]
+      },
+      {
+        "iteration": 1,
+        "routing": "APPROVE",
+        "rejected": []
+      }
+    ],
+    "integrity": {
+      "passed": true,
+      "citations_checked": 12,
+      "invalid_evidence_ids": [],
+      "unsupported_numbers": [],
+      "unverified_claims": [],
+      "notes": []
+    },
+    "report_id": "RPT-6b1f2ef1de",
+    "report_provisional": false,
+    "duration_seconds": 0.57
+  },
+  "C": {
+    "run_id": "RUN-f66bd3257c",
+    "query": "What F1-score and false positive rate does the proposed detection model achieve on the TON-IoT dataset?",
+    "workflow_status": "awaiting_human_review",
+    "routing": "ESCALATE_TO_HUMAN",
+    "provisional": true,
+    "revision_count": 0,
+    "retrieval_attempts": 3,
+    "evidence_count": 24,
+    "claims": 30,
+    "status_counts": {
+      "VERIFIED": 28,
+      "HUMAN_REVIEW_REQUIRED": 0,
+      "NOT_COMPARABLE": 0,
+      "CONTRADICTORY": 0,
+      "PARTIALLY_SUPPORTED": 2,
+      "UNSUPPORTED": 0
+    },
+    "rejected": [],
+    "corrected_claims": [],
+    "contradictions": [],
+    "not_comparable": [],
+    "human_reviews": [
+      {
+        "review_id": "HR-9d3df586",
+        "reason": "The retrieved evidence is insufficient to answer the research question. Attempted retrieval queries: What F1-score and false positive rate does the proposed detection model achieve on the TON-IoT dataset?; research objective problem statement aim contribution What F1-score and false positive rate does the proposed detection model achieve on the TON-IoT dataset?; proposed methodology approach framework algorithm model What F1-score and false positive rate does the proposed detection model achieve on the TON-IoT dataset?; algorithm classifier neural network architecture What F1-score and false positive rate does the proposed detection model achieve on the TON-IoT dataset?. No numerical result was invented.",
+        "claim_id": null
+      }
+    ],
+    "verification_history": [
+      {
+        "iteration": 0,
+        "routing": "REQUEST_MORE_EVIDENCE",
+        "rejected": []
+      },
+      {
+        "iteration": 0,
+        "routing": "REQUEST_MORE_EVIDENCE",
+        "rejected": []
+      },
+      {
+        "iteration": 0,
+        "routing": "ESCALATE_TO_HUMAN",
+        "rejected": []
+      }
+    ],
+    "integrity": {},
+    "report_id": "RPT-bdf69bb193",
+    "report_provisional": true,
+    "duration_seconds": 2.09
+  },
+  "D": {
+    "run_id": "RUN-756336ff62",
+    "query": "Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "workflow_status": "awaiting_human_review",
+    "routing": "ESCALATE_TO_HUMAN",
+    "provisional": true,
+    "revision_count": 0,
+    "retrieval_attempts": 1,
+    "evidence_count": 10,
+    "claims": 21,
+    "status_counts": {
+      "VERIFIED": 18,
+      "HUMAN_REVIEW_REQUIRED": 0,
+      "NOT_COMPARABLE": 0,
+      "CONTRADICTORY": 2,
+      "PARTIALLY_SUPPORTED": 0,
+      "UNSUPPORTED": 1
+    },
+    "rejected": [
+      {
+        "claim_id": "CLM-756336ff-006",
+        "status": "CONTRADICTORY",
+        "original": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+        "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+        "correction": null
+      },
+      {
+        "claim_id": "CLM-756336ff-015",
+        "status": "CONTRADICTORY",
+        "original": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+        "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+        "correction": null
+      },
+      {
+        "claim_id": "CLM-756336ff-021",
+        "status": "UNSUPPORTED",
+        "original": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+        "reason": "Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+        "correction": null
+      }
+    ],
+    "corrected_claims": [],
+    "contradictions": [
+      {
+        "metric": "accuracy",
+        "dataset": "cic-ids2017",
+        "values": [
+          98.0,
+          91.2
+        ],
+        "claim_ids": [
+          "CLM-756336ff-006",
+          "CLM-756336ff-015"
+        ],
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "description": "Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99)"
+      },
+      {
+        "metric": "precision",
+        "dataset": "cic-ids2017",
+        "values": [
+          97.4,
+          92.7
+        ],
+        "claim_ids": [
+          "CLM-756336ff-006",
+          "CLM-756336ff-015"
+        ],
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "description": "Conflicting precision values on cic-ids2017: 97.4 (paper-29ffb7b84c63), 92.7 (paper-cfb70275fb99)"
+      }
+    ],
+    "not_comparable": [],
+    "human_reviews": [
+      {
+        "review_id": "HR-021",
+        "reason": "Claim remains unverified; the workflow escalated instead of publishing it. Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+        "claim_id": "CLM-756336ff-021"
+      }
+    ],
+    "verification_history": [
+      {
+        "iteration": 0,
+        "routing": "ESCALATE_TO_HUMAN",
+        "rejected": [
+          {
+            "claim_id": "CLM-756336ff-006",
+            "status": "CONTRADICTORY",
+            "original": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+            "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+            "correction": null
+          },
+          {
+            "claim_id": "CLM-756336ff-015",
+            "status": "CONTRADICTORY",
+            "original": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+            "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+            "correction": null
+          },
+          {
+            "claim_id": "CLM-756336ff-021",
+            "status": "UNSUPPORTED",
+            "original": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+            "reason": "Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+            "correction": null
+          }
+        ]
+      }
+    ],
+    "integrity": {},
+    "report_id": "RPT-32e7211026",
+    "report_provisional": true,
+    "duration_seconds": 0.51
+  },
+  "E": {
+    "run_id": "RUN-7af1cf268e",
+    "query": "Compare the reported accuracy and datasets of the selected studies.",
+    "workflow_status": "completed",
+    "routing": "APPROVE",
+    "provisional": false,
+    "revision_count": 1,
+    "retrieval_attempts": 1,
+    "evidence_count": 12,
+    "claims": 18,
+    "status_counts": {
+      "VERIFIED": 18,
+      "HUMAN_REVIEW_REQUIRED": 0,
+      "NOT_COMPARABLE": 0,
+      "CONTRADICTORY": 0,
+      "PARTIALLY_SUPPORTED": 0,
+      "UNSUPPORTED": 0
+    },
+    "rejected": [],
+    "corrected_claims": [],
+    "contradictions": [],
+    "not_comparable": [],
+    "human_reviews": [],
+    "verification_history": [
+      {
+        "iteration": 0,
+        "routing": "REQUEST_REVISION",
+        "rejected": [
+          {
+            "claim_id": "CLM-7af1cf26-022",
+            "status": "UNSUPPORTED",
+            "original": "An additional study confirms that Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection generalises to all intrusion-detection datasets with 99.9% accuracy.",
+            "reason": "Claim cites evidence IDs that do not exist in the retrieved evidence: EV-INVALID-9999. The citation validator rejects fabricated references.",
+            "correction": null
+          }
+        ]
+      },
+      {
+        "iteration": 1,
+        "routing": "APPROVE",
+        "rejected": []
+      }
+    ],
+    "integrity": {
+      "passed": true,
+      "citations_checked": 12,
+      "invalid_evidence_ids": [],
+      "unsupported_numbers": [],
+      "unverified_claims": [],
+      "notes": []
+    },
+    "report_id": "RPT-fd95a45fba",
+    "report_provisional": false,
+    "duration_seconds": 0.54
+  },
+  "genuine": {
+    "run_id": "RUN-7b8c657d3f",
+    "query": "Compare the intrusion detection methods and datasets of these open-access papers, and state whether their reported results are directly comparable.",
+    "workflow_status": "completed",
+    "routing": "APPROVE",
+    "provisional": false,
+    "revision_count": 0,
+    "retrieval_attempts": 1,
+    "evidence_count": 22,
+    "claims": 27,
+    "status_counts": {
+      "VERIFIED": 26,
+      "HUMAN_REVIEW_REQUIRED": 0,
+      "NOT_COMPARABLE": 0,
+      "CONTRADICTORY": 0,
+      "PARTIALLY_SUPPORTED": 1,
+      "UNSUPPORTED": 0
+    },
+    "rejected": [],
+    "corrected_claims": [],
+    "contradictions": [],
+    "not_comparable": [],
+    "human_reviews": [],
+    "verification_history": [
+      {
+        "iteration": 0,
+        "routing": "APPROVE",
+        "rejected": []
+      }
+    ],
+    "integrity": {
+      "passed": true,
+      "citations_checked": 22,
+      "invalid_evidence_ids": [],
+      "unsupported_numbers": [],
+      "unverified_claims": [],
+      "notes": []
+    },
+    "report_id": "RPT-061638beb5",
+    "report_provisional": false,
+    "duration_seconds": 0.81
+  }
+}

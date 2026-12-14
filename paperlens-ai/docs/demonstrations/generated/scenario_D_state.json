@@ -1,0 +1,2246 @@
+{
+  "session_id": "demo-d",
+  "run_id": "RUN-756336ff62",
+  "user_query": "Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+  "mode": "compare",
+  "selected_paper_ids": [
+    "paper-29ffb7b84c63",
+    "paper-cfb70275fb99"
+  ],
+  "research_dimensions": [
+    "objective",
+    "methodology",
+    "algorithms",
+    "dataset",
+    "experimental_setup",
+    "evaluation_metrics",
+    "reported_results",
+    "limitations",
+    "research_gap"
+  ],
+  "retrieval_queries": [
+    "Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "research objective problem statement aim contribution Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "proposed methodology approach framework algorithm model Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "algorithm classifier neural network architecture Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "dataset data collection benchmark corpus Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "experimental setup training testing split environment hyperparameters Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "evaluation metrics accuracy precision recall f1 score false positive Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "reported results accuracy detection rate performance table Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "limitations drawbacks weaknesses threats to validity Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "future work open challenges research gaps not addressed Compare the reported accuracy of the selected studies on CIC-IDS2017."
+  ],
+  "retrieval_requests": [],
+  "evidence": [
+    {
+      "evidence_id": "EV-756336ff-001",
+      "paper_id": "paper-29ffb7b84c63",
+      "paper_title": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection",
+      "filename": "paper-29ffb7b84c63.md",
+      "authors": [
+        "A. Fixture",
+        "B. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 7,
+      "printed_page_label": null,
+      "section": "Results",
+      "chunk_id": "paper-29ffb7b84c63-p7-c0",
+      "passage": "## 6. Results\n\nThe proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent\nand an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 percent.",
+      "score": 0.7519,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-002",
+      "paper_id": "paper-29ffb7b84c63",
+      "paper_title": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection",
+      "filename": "paper-29ffb7b84c63.md",
+      "authors": [
+        "A. Fixture",
+        "B. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 10,
+      "printed_page_label": null,
+      "section": "Conclusion",
+      "chunk_id": "paper-29ffb7b84c63-p10-c0",
+      "passage": "## 9. Conclusion\n\nA 1D CNN detects attacks on CIC-IDS2017 with high reported accuracy under the described protocol.",
+      "score": 0.6052,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-003",
+      "paper_id": "paper-29ffb7b84c63",
+      "paper_title": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection",
+      "filename": "paper-29ffb7b84c63.md",
+      "authors": [
+        "A. Fixture",
+        "B. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 5,
+      "printed_page_label": null,
+      "section": "Dataset",
+      "chunk_id": "paper-29ffb7b84c63-p5-c0",
+      "passage": "## 4. Dataset\n\nAll experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured\nover five days. We merge the CSV files and remove rows with missing values, leaving 2,401,553 flows.\nThe data is split into 80 percent training and 20 percent testing.",
+      "score": 0.5866,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-004",
+      "paper_id": "paper-29ffb7b84c63",
+      "paper_title": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection",
+      "filename": "paper-29ffb7b84c63.md",
+      "authors": [
+        "A. Fixture",
+        "B. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 2,
+      "printed_page_label": null,
+      "section": "Abstract",
+      "chunk_id": "paper-29ffb7b84c63-p2-c0",
+      "passage": "## 1. Abstract\n\nWe evaluate a one-dimensional convolutional neural network for network intrusion detection on the\nCIC-IDS2017 dataset. The model reaches an accuracy of 98.0 percent and an F1-score of 97.1 percent in\nbinary attack detection. These figures are reported for the controlled synthetic fixture only.",
+      "score": 0.5843,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-005",
+      "paper_id": "paper-29ffb7b84c63",
+      "paper_title": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection",
+      "filename": "paper-29ffb7b84c63.md",
+      "authors": [
+        "A. Fixture",
+        "B. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 9,
+      "printed_page_label": null,
+      "section": "Limitations",
+      "chunk_id": "paper-29ffb7b84c63-p9-c0",
+      "passage": "## 8. Limitations\n\nResults are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\nNo temporal split is used, so flows from the same day appear in both training and test data.",
+      "score": 0.5738,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-006",
+      "paper_id": "paper-cfb70275fb99",
+      "paper_title": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017",
+      "filename": "paper-cfb70275fb99.md",
+      "authors": [
+        "E. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 6,
+      "printed_page_label": null,
+      "section": "Results",
+      "chunk_id": "paper-cfb70275fb99-p6-c0",
+      "passage": "## 5. Results\n\nOn the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7\npercent and a recall of 88.4 percent for binary attack detection.",
+      "score": 0.7364,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-007",
+      "paper_id": "paper-cfb70275fb99",
+      "paper_title": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017",
+      "filename": "paper-cfb70275fb99.md",
+      "authors": [
+        "E. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 9,
+      "printed_page_label": null,
+      "section": "Conclusion",
+      "chunk_id": "paper-cfb70275fb99-p9-c0",
+      "passage": "## 8. Conclusion\n\nThe random forest baseline reports 91.2 percent accuracy on CIC-IDS2017 under the protocol described here.",
+      "score": 0.7351,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-008",
+      "paper_id": "paper-cfb70275fb99",
+      "paper_title": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017",
+      "filename": "paper-cfb70275fb99.md",
+      "authors": [
+        "E. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 2,
+      "printed_page_label": null,
+      "section": "Abstract",
+      "chunk_id": "paper-cfb70275fb99-p2-c0",
+      "passage": "## 1. Abstract\n\nWe report a random forest baseline for binary intrusion detection on CIC-IDS2017. The baseline reaches an\naccuracy of 91.2 percent and a recall of 88.4 percent.",
+      "score": 0.6306,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-009",
+      "paper_id": "paper-cfb70275fb99",
+      "paper_title": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017",
+      "filename": "paper-cfb70275fb99.md",
+      "authors": [
+        "E. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 1,
+      "printed_page_label": null,
+      "section": null,
+      "chunk_id": "paper-cfb70275fb99-p1-c0",
+      "passage": "# Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017\n\nTitle: Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017\nAuthors: E. Fixture\nYear: 2024\n\n> **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing.\n> It is **not** a published research paper and must never be cited as one.\n> It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric,\n> in order to demonstrate contradiction handling.",
+      "score": 0.6069,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    },
+    {
+      "evidence_id": "EV-756336ff-010",
+      "paper_id": "paper-cfb70275fb99",
+      "paper_title": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017",
+      "filename": "paper-cfb70275fb99.md",
+      "authors": [
+        "E. Fixture"
+      ],
+      "year": 2024,
+      "page_number": 4,
+      "printed_page_label": null,
+      "section": "Dataset",
+      "chunk_id": "paper-cfb70275fb99-p4-c0",
+      "passage": "## 3. Dataset\n\nThe experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training\nand test data.",
+      "score": 0.594,
+      "retrieval_query": "research objective problem statement aim contribution",
+      "kind": "synthetic"
+    }
+  ],
+  "evidence_summary": "10 evidence passages retrieved across 2 paper(s).\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection: 5 passages\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017: 5 passages",
+  "insufficient_evidence": false,
+  "draft_claims": [
+    {
+      "claim_id": "CLM-756336ff-001",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+      "dimension": "objective",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-002",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+      "dimension": "methodology",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-004"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-003",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d",
+      "dimension": "algorithms",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-004",
+        "EV-756336ff-003"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-004",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d",
+      "dimension": "dataset",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-003",
+        "EV-756336ff-005"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-005",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d",
+      "dimension": "experimental_setup",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-003",
+        "EV-756336ff-005"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-006",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+      "dimension": "evaluation_metrics",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [
+        {
+          "metric": "accuracy",
+          "value": 98.0,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        },
+        {
+          "metric": "precision",
+          "value": 97.4,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        }
+      ],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-007",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017.",
+      "dimension": "reported_results",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-004"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [
+        {
+          "metric": "accuracy",
+          "value": 98.0,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        },
+        {
+          "metric": "precision",
+          "value": 97.4,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        },
+        {
+          "metric": "F1-score",
+          "value": 97.1,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        }
+      ],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-008",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d",
+      "dimension": "limitations",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-005",
+        "EV-756336ff-001"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-009",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+      "dimension": "research_gap",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-010",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+      "dimension": "objective",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-009",
+        "EV-756336ff-006"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-011",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+      "dimension": "methodology",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-006",
+        "EV-756336ff-007"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-012",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+      "dimension": "algorithms",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-006",
+        "EV-756336ff-007"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-013",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d",
+      "dimension": "dataset",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-010",
+        "EV-756336ff-009"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-014",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d",
+      "dimension": "experimental_setup",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-010",
+        "EV-756336ff-006"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-015",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+      "dimension": "evaluation_metrics",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-006",
+        "EV-756336ff-008"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [
+        {
+          "metric": "precision",
+          "value": 92.7,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "metric": "accuracy",
+          "value": 91.2,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        }
+      ],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-016",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017.",
+      "dimension": "reported_results",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-006",
+        "EV-756336ff-008"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [
+        {
+          "metric": "precision",
+          "value": 92.7,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "metric": "accuracy",
+          "value": 91.2,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "metric": "recall",
+          "value": 88.4,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        }
+      ],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-017",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+      "dimension": "limitations",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-006",
+        "EV-756336ff-007"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-018",
+      "text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+      "dimension": "research_gap",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-009",
+        "EV-756336ff-006"
+      ],
+      "paper_ids": [
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": null,
+      "comparability_reason": null,
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-019",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy 98% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports accuracy 91.2% on CIC-IDS2017. Both values refer to the same dataset and metric.",
+      "dimension": "reported_results",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63",
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [
+        {
+          "metric": "accuracy",
+          "value": 98.0,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        },
+        {
+          "metric": "accuracy",
+          "value": 91.2,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        }
+      ],
+      "comparability": "directly_comparable",
+      "comparability_reason": "Same dataset, metric and reported protocol appear in the retrieved evidence.",
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-020",
+      "text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports precision 97.4% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision 92.7% on CIC-IDS2017. Both values refer to the same dataset and metric.",
+      "dimension": "reported_results",
+      "kind": "published_finding",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63",
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [
+        {
+          "metric": "precision",
+          "value": 97.4,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split. The false positive rate is 2.1 perc",
+          "evidence_ids": [
+            "EV-756336ff-001"
+          ]
+        },
+        {
+          "metric": "precision",
+          "value": 92.7,
+          "unit": "%",
+          "dataset": "CIC-IDS2017",
+          "context": "## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.",
+          "evidence_ids": [
+            "EV-756336ff-006"
+          ]
+        }
+      ],
+      "comparability": "directly_comparable",
+      "comparability_reason": "Same dataset, metric and reported protocol appear in the retrieved evidence.",
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    },
+    {
+      "claim_id": "CLM-756336ff-021",
+      "text": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+      "dimension": "reported_results",
+      "kind": "interpretation",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "paper_ids": [
+        "paper-29ffb7b84c63",
+        "paper-cfb70275fb99"
+      ],
+      "numerical_results": [],
+      "comparability": "partially_comparable",
+      "comparability_reason": "Interpretive summary of cited results.",
+      "origin": "analysis_agent",
+      "revised_from": null,
+      "revision_note": null
+    }
+  ],
+  "comparison_matrix": {
+    "dimensions": [
+      "objective",
+      "methodology",
+      "algorithms",
+      "dataset",
+      "experimental_setup",
+      "evaluation_metrics",
+      "reported_results",
+      "limitations",
+      "research_gap"
+    ],
+    "paper_ids": [
+      "paper-29ffb7b84c63",
+      "paper-cfb70275fb99"
+    ],
+    "cells": [
+      {
+        "dimension": "objective",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-002"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "objective",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-009",
+          "EV-756336ff-006"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "methodology",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-004"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "methodology",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-007"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "algorithms",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-004",
+          "EV-756336ff-003"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "algorithms",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-007"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "dataset",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-003",
+          "EV-756336ff-005"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "dataset",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-010",
+          "EV-756336ff-009"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "experimental_setup",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-003",
+          "EV-756336ff-005"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "experimental_setup",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-010",
+          "EV-756336ff-006"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "evaluation_metrics",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-002"
+        ],
+        "comparability": "not_directly_comparable",
+        "comparability_reason": "Different evaluation metrics are reported (accuracy, precision), so the values measure different things."
+      },
+      {
+        "dimension": "evaluation_metrics",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-008"
+        ],
+        "comparability": "not_directly_comparable",
+        "comparability_reason": "Different evaluation metrics are reported (accuracy, precision), so the values measure different things."
+      },
+      {
+        "dimension": "reported_results",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017.",
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-004"
+        ],
+        "comparability": "not_directly_comparable",
+        "comparability_reason": "Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things."
+      },
+      {
+        "dimension": "reported_results",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017.",
+        "evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-008"
+        ],
+        "comparability": "not_directly_comparable",
+        "comparability_reason": "Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things."
+      },
+      {
+        "dimension": "limitations",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-005",
+          "EV-756336ff-001"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "limitations",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-007"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "research_gap",
+        "paper_id": "paper-29ffb7b84c63",
+        "value": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-002"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      },
+      {
+        "dimension": "research_gap",
+        "paper_id": "paper-cfb70275fb99",
+        "value": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+        "evidence_ids": [
+          "EV-756336ff-009",
+          "EV-756336ff-006"
+        ],
+        "comparability": "directly_comparable",
+        "comparability_reason": null
+      }
+    ],
+    "comparability": [
+      {
+        "dimension": "evaluation_metrics",
+        "level": "not_directly_comparable",
+        "reason": "Different evaluation metrics are reported (accuracy, precision), so the values measure different things.",
+        "paper_ids": [
+          "paper-29ffb7b84c63",
+          "paper-29ffb7b84c63",
+          "paper-cfb70275fb99",
+          "paper-cfb70275fb99"
+        ]
+      },
+      {
+        "dimension": "reported_results",
+        "level": "not_directly_comparable",
+        "reason": "Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things.",
+        "paper_ids": [
+          "paper-29ffb7b84c63",
+          "paper-29ffb7b84c63",
+          "paper-29ffb7b84c63",
+          "paper-cfb70275fb99",
+          "paper-cfb70275fb99",
+          "paper-cfb70275fb99",
+          "paper-29ffb7b84c63",
+          "paper-29ffb7b84c63",
+          "paper-29ffb7b84c63",
+          "paper-29ffb7b84c63"
+        ]
+      }
+    ]
+  },
+  "analysis_summary": "Draft comparison summary\n\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017.\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+  "verification": {
+    "verifications": [
+      {
+        "claim_id": "CLM-756336ff-001",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 57% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-002"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-002",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 90% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-004"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-003",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 73% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-004",
+          "EV-756336ff-003"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-004",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 63% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-003",
+          "EV-756336ff-005"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-005",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 43% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-003",
+          "EV-756336ff-005"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-006",
+        "status": "CONTRADICTORY",
+        "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-002"
+        ],
+        "conflicting_evidence_ids": [
+          "EV-756336ff-006"
+        ],
+        "suggested_correction": null,
+        "recommended_action": "ESCALATE_TO_HUMAN",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap",
+          "contradiction_detection"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-007",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 83% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-004"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017."
+      },
+      {
+        "claim_id": "CLM-756336ff-008",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 56% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-005",
+          "EV-756336ff-001"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-009",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 57% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-002"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-010",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 97% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-009",
+          "EV-756336ff-006"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-011",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 88% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-007"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-012",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 79% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-007"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-013",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 94% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-010",
+          "EV-756336ff-009"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-014",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 74% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-010",
+          "EV-756336ff-006"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-015",
+        "status": "CONTRADICTORY",
+        "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-008"
+        ],
+        "conflicting_evidence_ids": [
+          "EV-756336ff-001"
+        ],
+        "suggested_correction": null,
+        "recommended_action": "ESCALATE_TO_HUMAN",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap",
+          "contradiction_detection"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-016",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 80% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-008"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017."
+      },
+      {
+        "claim_id": "CLM-756336ff-017",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 83% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-006",
+          "EV-756336ff-007"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-018",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 97% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-009",
+          "EV-756336ff-006"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d"
+      },
+      {
+        "claim_id": "CLM-756336ff-019",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 33% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy 98% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports accuracy 91.2% on CIC-IDS2017. Both values refer to the same dataset and metric."
+      },
+      {
+        "claim_id": "CLM-756336ff-020",
+        "status": "VERIFIED",
+        "reason": "Citations resolve, every reported value appears in the cited passage, and 33% of the claim's terms are supported by the evidence.",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "APPROVE",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap"
+        ],
+        "semantic_review": null,
+        "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports precision 97.4% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision 92.7% on CIC-IDS2017. Both values refer to the same dataset and metric."
+      },
+      {
+        "claim_id": "CLM-756336ff-021",
+        "status": "UNSUPPORTED",
+        "reason": "Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+        "supporting_evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "conflicting_evidence_ids": [],
+        "suggested_correction": null,
+        "recommended_action": "REQUEST_REVISION",
+        "checks": [
+          "citation_resolution",
+          "page_reference",
+          "numeric_presence",
+          "support_overlap",
+          "interpretation_label"
+        ],
+        "semantic_review": null,
+        "original_text": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ."
+      }
+    ],
+    "routing": "ESCALATE_TO_HUMAN",
+    "summary": "21 claims reviewed: VERIFIED: 18, UNSUPPORTED: 1, CONTRADICTORY: 2. Routing: ESCALATE_TO_HUMAN. 2 contradiction(s) require human review.",
+    "revision_instructions": [
+      "CLM-756336ff-006: Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+      "CLM-756336ff-015: Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+      "CLM-756336ff-021: Interpretive claim has no meaningful connection to its cited passages (lexical support 4%)."
+    ],
+    "evidence_requests": [
+      "accuracy on cic-ids2017 reconciliation (conflicting reported values)",
+      "precision on cic-ids2017 reconciliation (conflicting reported values)"
+    ],
+    "contradictions": [
+      {
+        "metric": "accuracy",
+        "dataset": "cic-ids2017",
+        "values": [
+          98.0,
+          91.2
+        ],
+        "claim_ids": [
+          "CLM-756336ff-006",
+          "CLM-756336ff-015"
+        ],
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "description": "Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99)"
+      },
+      {
+        "metric": "precision",
+        "dataset": "cic-ids2017",
+        "values": [
+          97.4,
+          92.7
+        ],
+        "claim_ids": [
+          "CLM-756336ff-006",
+          "CLM-756336ff-015"
+        ],
+        "evidence_ids": [
+          "EV-756336ff-001",
+          "EV-756336ff-006"
+        ],
+        "description": "Conflicting precision values on cic-ids2017: 97.4 (paper-29ffb7b84c63), 92.7 (paper-cfb70275fb99)"
+      }
+    ],
+    "not_comparable": [],
+    "approved_claim_ids": [
+      "CLM-756336ff-001",
+      "CLM-756336ff-002",
+      "CLM-756336ff-003",
+      "CLM-756336ff-004",
+      "CLM-756336ff-005",
+      "CLM-756336ff-007",
+      "CLM-756336ff-008",
+      "CLM-756336ff-009",
+      "CLM-756336ff-010",
+      "CLM-756336ff-011",
+      "CLM-756336ff-012",
+      "CLM-756336ff-013",
+      "CLM-756336ff-014",
+      "CLM-756336ff-016",
+      "CLM-756336ff-017",
+      "CLM-756336ff-018",
+      "CLM-756336ff-019",
+      "CLM-756336ff-020"
+    ]
+  },
+  "verification_history": [
+    {
+      "iteration": 0,
+      "routing": "ESCALATE_TO_HUMAN",
+      "statuses": {
+        "CONTRADICTORY": 2,
+        "VERIFIED": 18,
+        "UNSUPPORTED": 1
+      },
+      "verifications": [
+        {
+          "claim_id": "CLM-756336ff-001",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 57% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-002"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-002",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 90% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-004"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-003",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 73% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-004",
+            "EV-756336ff-003"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-004",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 63% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-003",
+            "EV-756336ff-005"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-005",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 43% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-003",
+            "EV-756336ff-005"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-006",
+          "status": "CONTRADICTORY",
+          "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-002"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-007",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 83% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017.",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-004"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-008",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 56% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-005",
+            "EV-756336ff-001"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-009",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 57% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-002"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-010",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 97% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-009",
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-011",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 88% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-006",
+            "EV-756336ff-007"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-012",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 79% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-006",
+            "EV-756336ff-007"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-013",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 94% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-010",
+            "EV-756336ff-009"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-014",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 74% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-010",
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-015",
+          "status": "CONTRADICTORY",
+          "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-006",
+            "EV-756336ff-008"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-016",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 80% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017.",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-006",
+            "EV-756336ff-008"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-017",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 83% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-006",
+            "EV-756336ff-007"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-018",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 97% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-009",
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-019",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 33% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy 98% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports accuracy 91.2% on CIC-IDS2017. Both values refer to the same dataset and metric.",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-020",
+          "status": "VERIFIED",
+          "reason": "Citations resolve, every reported value appears in the cited passage, and 33% of the claim's terms are supported by the evidence.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports precision 97.4% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision 92.7% on CIC-IDS2017. Both values refer to the same dataset and metric.",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-006"
+          ]
+        },
+        {
+          "claim_id": "CLM-756336ff-021",
+          "status": "UNSUPPORTED",
+          "reason": "Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+          "original_text": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+          "suggested_correction": null,
+          "supporting_evidence_ids": [
+            "EV-756336ff-001",
+            "EV-756336ff-006"
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "claim_id": "CLM-756336ff-006",
+          "status": "CONTRADICTORY",
+          "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+          "original_text": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+          "suggested_correction": null
+        },
+        {
+          "claim_id": "CLM-756336ff-015",
+          "status": "CONTRADICTORY",
+          "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+          "original_text": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+          "suggested_correction": null
+        },
+        {
+          "claim_id": "CLM-756336ff-021",
+          "status": "UNSUPPORTED",
+          "reason": "Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+          "original_text": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+          "suggested_correction": null
+        }
+      ]
+    }
+  ],
+  "rejected_claims": [],
+  "corrected_claims": [],
+  "revision_instructions": [
+    "CLM-756336ff-006: Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+    "CLM-756336ff-015: Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+    "CLM-756336ff-021: Interpretive claim has no meaningful connection to its cited passages (lexical support 4%)."
+  ],
+  "revision_history": [],
+  "contradictions": [
+    {
+      "metric": "accuracy",
+      "dataset": "cic-ids2017",
+      "values": [
+        98.0,
+        91.2
+      ],
+      "claim_ids": [
+        "CLM-756336ff-006",
+        "CLM-756336ff-015"
+      ],
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "description": "Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99)"
+    },
+    {
+      "metric": "precision",
+      "dataset": "cic-ids2017",
+      "values": [
+        97.4,
+        92.7
+      ],
+      "claim_ids": [
+        "CLM-756336ff-006",
+        "CLM-756336ff-015"
+      ],
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "description": "Conflicting precision values on cic-ids2017: 97.4 (paper-29ffb7b84c63), 92.7 (paper-cfb70275fb99)"
+    }
+  ],
+  "not_comparable": [],
+  "human_review_requests": [
+    {
+      "review_id": "HR-021",
+      "run_id": "RUN-756336ff62",
+      "claim_id": "CLM-756336ff-021",
+      "claim_text": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+      "reason": "Claim remains unverified; the workflow escalated instead of publishing it. Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "supporting_evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "conflicting_evidence_ids": [],
+      "recommended_actions": [
+        "request_additional_evidence",
+        "exclude_claim",
+        "accept_limitation",
+        "reject_conclusion"
+      ],
+      "created_at": "2026-12-07T12:13:20+00:00",
+      "resolved_at": null
+    }
+  ],
+  "human_decisions": [],
+  "excluded_claim_ids": [],
+  "accepted_limitations": [],
+  "reviewer_notes": [],
+  "evidence_limitations": [
+    "Dimensions without retrieved evidence: Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection: Research objective, Proposed methodology, Algorithms / models, Experimental setup, Research gaps"
+  ],
+  "final_verified_claims": [],
+  "final_report": {
+    "report_id": "RPT-32e7211026",
+    "run_id": "RUN-756336ff62",
+    "title": "Research comparison: Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+    "markdown": "# ScholarLens AI \u2014 Research Comparison Report\n\n*Generated 2026-12-07T12:13:20+00:00 \u00b7 run `RUN-756336ff62` \u00b7 provider: deterministic offline engine (no LLM) \u00b7 embeddings: sentence-transformers \u00b7 revisions: 0 \u00b7 retrieval attempts: 1*\n\n\n> **PROVISIONAL REPORT \u2014 human review unresolved.** This report contains only findings that passed verification, but at least one claim still requires a human decision. Unresolved claims are listed in Section 12 and Section 15 and must not be cited as established findings.\n\n## 1. Executive summary\n\nThis report compares **2 research paper(s)** in response to the research question above. Retrieval produced 10 cited evidence passages; the Analysis Agent drafted 21 claims, of which **18 were verified**, 0 partially supported, 0 flagged as not directly comparable, 1 unsupported and 2 contradictory.\n\n**Key verified findings**\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d ([P1, logical p. 7, Results, EV-756336ff-001])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d ([P1, logical p. 7, Results, EV-756336ff-001])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d ([P1, logical p. 2, Abstract, EV-756336ff-004])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d ([P1, logical p. 5, Dataset, EV-756336ff-003])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d ([P1, logical p. 5, Dataset, EV-756336ff-003])\n\nNot all drafted claims could be verified. Rejected statements are preserved with their rejection reasons in Section 11; they are not part of the findings above.\n**This report is provisional**: missing or contradictory evidence was escalated for human review.\n\n## 2. Research question\n\nCompare the reported accuracy of the selected studies on CIC-IDS2017.\n\n## 3. Selected research papers\n\n| # | Title | Authors | Year | Kind | Pages | Source |\n| --- | --- | --- | --- | --- | --- | --- |\n| P1 | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection | A. Fixture, B. Fixture | 2024 | **CONTROLLED SYNTHETIC FIXTURE** | 10 | not available |\n| P2 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 | E. Fixture | 2024 | **CONTROLLED SYNTHETIC FIXTURE** | 9 | not available |\n\n## 4. Comparison methodology\n\n1. **Retrieval** \u2014 the Retrieval Agent planned dimension-specific queries and retrieved passages from each selected paper separately, avoiding one paper dominating the evidence set.\n2. **Analysis** \u2014 the Analysis Agent restated reported methods, datasets, metrics and results, citing an evidence ID for every factual claim. Missing information is marked *Not reported in retrieved evidence*.\n3. **Verification** \u2014 the Verification Agent independently resolved every citation, confirmed page references, checked that each number appears in the cited passage, assessed comparability of the experimental conditions and scanned for contradictions.\n4. **Routing** \u2014 claims that failed verification were sent back for revision or escalated to human review; only verified or explicitly labelled statements enter this report.\n5. **Bounded loops** \u2014 0 revision cycle(s) and 1 retrieval attempt(s) were used (configured maximum three each).\n\n## 5. Research comparison matrix\n\nCells marked *Not reported in retrieved evidence* are gaps in the indexed evidence, not values of zero.\n\n| Dimension | P1 | P2 |\n| --- | --- | --- |\n| Research objective | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must neve\u2026 |\n| Proposed methodology | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d |\n| Algorithms / models | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection\u2026 |\n| Dataset | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d |\n| Experimental setup | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d |\n| Evaluation metrics | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d |\n| Reported results | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017. | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017. |\n| Limitations | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d |\n| Research gaps | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS20\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be \u2026 |\n\n## 6. Published findings (as reported in the cited papers)\n\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 10, Conclusion, EV-756336ff-002] `CLM-756336ff-001`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 2, Abstract, EV-756336ff-004] `CLM-756336ff-002`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d [P1, logical p. 2, Abstract, EV-756336ff-004] [P1, logical p. 5, Dataset, EV-756336ff-003] `CLM-756336ff-003`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d [P1, logical p. 5, Dataset, EV-756336ff-003] [P1, logical p. 9, Limitations, EV-756336ff-005] `CLM-756336ff-004`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d [P1, logical p. 5, Dataset, EV-756336ff-003] [P1, logical p. 9, Limitations, EV-756336ff-005] `CLM-756336ff-005`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017. [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 2, Abstract, EV-756336ff-004] `CLM-756336ff-007`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d [P1, logical p. 9, Limitations, EV-756336ff-005] [P1, logical p. 7, Results, EV-756336ff-001] `CLM-756336ff-008`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 10, Conclusion, EV-756336ff-002] `CLM-756336ff-009`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d [P2, logical p. 1, EV-756336ff-009] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-010`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 9, Conclusion, EV-756336ff-007] `CLM-756336ff-011`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 9, Conclusion, EV-756336ff-007] `CLM-756336ff-012`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d [P2, logical p. 4, Dataset, EV-756336ff-010] [P2, logical p. 1, EV-756336ff-009] `CLM-756336ff-013`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d [P2, logical p. 4, Dataset, EV-756336ff-010] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-014`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017. [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 2, Abstract, EV-756336ff-008] `CLM-756336ff-016`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 9, Conclusion, EV-756336ff-007] `CLM-756336ff-017`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d [P2, logical p. 1, EV-756336ff-009] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-018`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy 98% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports accuracy 91.2% on CIC-IDS2017. Both values refer to the same dataset and metric. [P1, logical p. 7, Results, EV-756336ff-001] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-019`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports precision 97.4% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision 92.7% on CIC-IDS2017. Both values refer to the same dataset and metric. [P1, logical p. 7, Results, EV-756336ff-001] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-020`\n\n## 7. Interpretation and analysis (AI-generated \u2014 not published findings)\n\nDraft comparison summary\n\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017.\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d\n\nNo interpretive claim was approved. All statements above are restatements of reported results.\n\n\n## 8. Methodological differences\n\n- **Dataset** differs across papers: P1 \u2014 Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured \u2026 P2 \u2014 Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d\n\n- **Methodology** differs across papers: P1 \u2014 Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score\u2026 P2 \u2014 Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.\u2026\n\n- **Experimental setup** differs across papers: P1 \u2014 Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d P2 \u2014 Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d\n\n- **Comparability** (evaluation_metrics) \u2014 not directly comparable: Different evaluation metrics are reported (accuracy, precision), so the values measure different things.\n\n- **Comparability** (reported_results) \u2014 not directly comparable: Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things.\n\n## 9. Reported experimental results\n\n| Paper | Metric | Value | Unit | Dataset | Evaluation context | Evidence |\n| --- | --- | --- | --- | --- | --- | --- |\n| P1 | accuracy | 98 | % | CIC-IDS2017 | ## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on th\u2026 | [P1, logical p. 7, Results, EV-756336ff-001] |\n| P1 | precision | 97.4 | % | CIC-IDS2017 | ## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on th\u2026 | [P1, logical p. 7, Results, EV-756336ff-001] |\n| P1 | F1-score | 97.1 | % | CIC-IDS2017 | ## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on th\u2026 | [P1, logical p. 7, Results, EV-756336ff-001] |\n| P2 | precision | 92.7 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P2 | accuracy | 91.2 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P2 | recall | 88.4 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P1 | accuracy | 91.2 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P1 | precision | 92.7 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n\n## 10. Comparability assessment\n\n| Dimension | Classification | Reason |\n| --- | --- | --- |\n| evaluation_metrics | Not directly comparable | Different evaluation metrics are reported (accuracy, precision), so the values measure different things. |\n| reported_results | Not directly comparable | Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things. |\n\n## 11. Contradictory or unsupported findings\n\n**Contradictions detected (both sources preserved, neither chosen arbitrarily):**\n- Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99) \u2014 evidence: [P1, logical p. 7, Results, EV-756336ff-001], [P2, logical p. 6, Results, EV-756336ff-006]\n- Conflicting precision values on cic-ids2017: 97.4 (paper-29ffb7b84c63), 92.7 (paper-cfb70275fb99) \u2014 evidence: [P1, logical p. 7, Results, EV-756336ff-001], [P2, logical p. 6, Results, EV-756336ff-006]\n\n**Claims that did not pass verification:**\n- `CLM-756336ff-006` \u2014 **CONTRADICTORY** \u2014 Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.\n  - Original statement: Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- `CLM-756336ff-015` \u2014 **CONTRADICTORY** \u2014 Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.\n  - Original statement: Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d\n- `CLM-756336ff-021` \u2014 **UNSUPPORTED** \u2014 Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).\n  - Original statement: Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.\n\n## 12. Research gaps\n\nNo dimension was entirely missing from the retrieved evidence.\n\n## 13. Limitations\n\n- Findings are limited to the passages retrieved from the indexed documents; absence of evidence is not evidence of absence.\n- Reported values are reproduced as stated by the authors; this system does not re-run experiments.\n- Comparisons are only as reliable as the reported evaluation conditions (dataset, split, metric definition, class balance).\n- Verification is rule-based plus (optionally) an LLM second opinion; it reduces but cannot eliminate the risk of misreading an author's intent.\n- Embedding backend used for this run: sentence-transformers. Different backends change retrieval ranking.\n- Evidence limitation: Dimensions without retrieved evidence: Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection: Research objective, Proposed methodology, Algorithms / models, Experimental setup, Research gaps\n- **This run includes controlled synthetic fixtures.** They are labelled and must not be cited as published research.\n\n## 14. Human review status\n\nNo human review was required for this run; all included claims passed verification.\n\n## 15. Conclusion\n\nAcross the 2 selected papers, 18 verified published finding(s) are reported in Section 6 and their sources are listed in Section 16. Because the reported results were produced under different experimental conditions, this report does not rank the methods; it reports what each paper states and flags the differences.\n\n## 16. References and citations\n\n**Papers**\n\n- [P1] Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection. A. Fixture, B. Fixture. 2024. \n  - \u26a0 Controlled synthetic fixture created for verification testing \u2014 not published research.\n- [P2] Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017. E. Fixture. 2024. \n  - \u26a0 Controlled synthetic fixture created for verification testing \u2014 not published research.\n\n**Evidence passages**\n\n| Evidence | Paper | PDF page | Section | Retrieval score | Chunk |\n| --- | --- | --- | --- | --- | --- |\n| EV-756336ff-001 | P1 | 7 | Results | 0.752 | paper-29ffb7b84c63-p7-c0 |\n| EV-756336ff-002 | P1 | 10 | Conclusion | 0.605 | paper-29ffb7b84c63-p10-c0 |\n| EV-756336ff-003 | P1 | 5 | Dataset | 0.587 | paper-29ffb7b84c63-p5-c0 |\n| EV-756336ff-004 | P1 | 2 | Abstract | 0.584 | paper-29ffb7b84c63-p2-c0 |\n| EV-756336ff-005 | P1 | 9 | Limitations | 0.574 | paper-29ffb7b84c63-p9-c0 |\n| EV-756336ff-006 | P2 | 6 | Results | 0.736 | paper-cfb70275fb99-p6-c0 |\n| EV-756336ff-007 | P2 | 9 | Conclusion | 0.735 | paper-cfb70275fb99-p9-c0 |\n| EV-756336ff-008 | P2 | 2 | Abstract | 0.631 | paper-cfb70275fb99-p2-c0 |\n| EV-756336ff-009 | P2 | 1 | not detected | 0.607 | paper-cfb70275fb99-p1-c0 |\n| EV-756336ff-010 | P2 | 4 | Dataset | 0.594 | paper-cfb70275fb99-p4-c0 |\n\n## 17. Verification audit summary\n\n| Verification status | Claims |\n| --- | --- |\n| VERIFIED | 18 |\n| PARTIALLY SUPPORTED | 0 |\n| UNSUPPORTED | 1 |\n| CONTRADICTORY | 2 |\n| NOT COMPARABLE | 0 |\n| HUMAN REVIEW REQUIRED | 0 |\n\n**Deterministic checks executed:** citation_resolution, contradiction_detection, interpretation_label, numeric_presence, page_reference, support_overlap.\n**Final citation integrity check:** passed (0 citations resolved).\n\n**Claims rejected (with reasons):**\n\n| Claim | Status | Reason | Original statement | Suggested correction |\n| --- | --- | --- | --- | --- |\n| CLM-756336ff-006 | CONTRADICTORY | Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily. | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1\u2026 | \u2014 |\n| CLM-756336ff-015 | CONTRADICTORY | Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily. | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for bina\u2026 | \u2014 |\n| CLM-756336ff-021 | UNSUPPORTED | Interpretive claim has no meaningful connection to its cited passages (lexical support 4%). | Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions\u2026 | \u2014 |\n\nRun metadata: provider `deterministic offline engine (no LLM)`, embeddings `sentence-transformers`, revision cycles `0`, retrieval attempts `1`, started `2026-12-07T12:13:19+00:00`.\n",
+    "provisional": true,
+    "created_at": "2026-12-07T12:13:20+00:00",
+    "verified_claim_count": 18,
+    "unresolved_claims": 3,
+    "citations_checked": 0,
+    "integrity_passed": true,
+    "integrity_notes": []
+  },
+  "report_markdown": "# ScholarLens AI \u2014 Research Comparison Report\n\n*Generated 2026-12-07T12:13:20+00:00 \u00b7 run `RUN-756336ff62` \u00b7 provider: deterministic offline engine (no LLM) \u00b7 embeddings: sentence-transformers \u00b7 revisions: 0 \u00b7 retrieval attempts: 1*\n\n\n> **PROVISIONAL REPORT \u2014 human review unresolved.** This report contains only findings that passed verification, but at least one claim still requires a human decision. Unresolved claims are listed in Section 12 and Section 15 and must not be cited as established findings.\n\n## 1. Executive summary\n\nThis report compares **2 research paper(s)** in response to the research question above. Retrieval produced 10 cited evidence passages; the Analysis Agent drafted 21 claims, of which **18 were verified**, 0 partially supported, 0 flagged as not directly comparable, 1 unsupported and 2 contradictory.\n\n**Key verified findings**\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d ([P1, logical p. 7, Results, EV-756336ff-001])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d ([P1, logical p. 7, Results, EV-756336ff-001])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d ([P1, logical p. 2, Abstract, EV-756336ff-004])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d ([P1, logical p. 5, Dataset, EV-756336ff-003])\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d ([P1, logical p. 5, Dataset, EV-756336ff-003])\n\nNot all drafted claims could be verified. Rejected statements are preserved with their rejection reasons in Section 11; they are not part of the findings above.\n**This report is provisional**: missing or contradictory evidence was escalated for human review.\n\n## 2. Research question\n\nCompare the reported accuracy of the selected studies on CIC-IDS2017.\n\n## 3. Selected research papers\n\n| # | Title | Authors | Year | Kind | Pages | Source |\n| --- | --- | --- | --- | --- | --- | --- |\n| P1 | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection | A. Fixture, B. Fixture | 2024 | **CONTROLLED SYNTHETIC FIXTURE** | 10 | not available |\n| P2 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 | E. Fixture | 2024 | **CONTROLLED SYNTHETIC FIXTURE** | 9 | not available |\n\n## 4. Comparison methodology\n\n1. **Retrieval** \u2014 the Retrieval Agent planned dimension-specific queries and retrieved passages from each selected paper separately, avoiding one paper dominating the evidence set.\n2. **Analysis** \u2014 the Analysis Agent restated reported methods, datasets, metrics and results, citing an evidence ID for every factual claim. Missing information is marked *Not reported in retrieved evidence*.\n3. **Verification** \u2014 the Verification Agent independently resolved every citation, confirmed page references, checked that each number appears in the cited passage, assessed comparability of the experimental conditions and scanned for contradictions.\n4. **Routing** \u2014 claims that failed verification were sent back for revision or escalated to human review; only verified or explicitly labelled statements enter this report.\n5. **Bounded loops** \u2014 0 revision cycle(s) and 1 retrieval attempt(s) were used (configured maximum three each).\n\n## 5. Research comparison matrix\n\nCells marked *Not reported in retrieved evidence* are gaps in the indexed evidence, not values of zero.\n\n| Dimension | P1 | P2 |\n| --- | --- | --- |\n| Research objective | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must neve\u2026 |\n| Proposed methodology | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d |\n| Algorithms / models | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection\u2026 |\n| Dataset | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d |\n| Experimental setup | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d |\n| Evaluation metrics | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d |\n| Reported results | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017. | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017. |\n| Limitations | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d |\n| Research gaps | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS20\u2026 | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be \u2026 |\n\n## 6. Published findings (as reported in the cited papers)\n\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 10, Conclusion, EV-756336ff-002] `CLM-756336ff-001`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 2, Abstract, EV-756336ff-004] `CLM-756336ff-002`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d [P1, logical p. 2, Abstract, EV-756336ff-004] [P1, logical p. 5, Dataset, EV-756336ff-003] `CLM-756336ff-003`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d [P1, logical p. 5, Dataset, EV-756336ff-003] [P1, logical p. 9, Limitations, EV-756336ff-005] `CLM-756336ff-004`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d [P1, logical p. 5, Dataset, EV-756336ff-003] [P1, logical p. 9, Limitations, EV-756336ff-005] `CLM-756336ff-005`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017. [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 2, Abstract, EV-756336ff-004] `CLM-756336ff-007`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d [P1, logical p. 9, Limitations, EV-756336ff-005] [P1, logical p. 7, Results, EV-756336ff-001] `CLM-756336ff-008`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d [P1, logical p. 7, Results, EV-756336ff-001] [P1, logical p. 10, Conclusion, EV-756336ff-002] `CLM-756336ff-009`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d [P2, logical p. 1, EV-756336ff-009] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-010`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 9, Conclusion, EV-756336ff-007] `CLM-756336ff-011`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Algorithms / models: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 9, Conclusion, EV-756336ff-007] `CLM-756336ff-012`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d [P2, logical p. 4, Dataset, EV-756336ff-010] [P2, logical p. 1, EV-756336ff-009] `CLM-756336ff-013`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d [P2, logical p. 4, Dataset, EV-756336ff-010] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-014`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision = 92.7% on CIC-IDS2017; accuracy = 91.2% on CIC-IDS2017; recall = 88.4% on CIC-IDS2017. [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 2, Abstract, EV-756336ff-008] `CLM-756336ff-016`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Limitations: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d [P2, logical p. 6, Results, EV-756336ff-006] [P2, logical p. 9, Conclusion, EV-756336ff-007] `CLM-756336ff-017`\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research gaps: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d [P2, logical p. 1, EV-756336ff-009] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-018`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy 98% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports accuracy 91.2% on CIC-IDS2017. Both values refer to the same dataset and metric. [P1, logical p. 7, Results, EV-756336ff-001] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-019`\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports precision 97.4% on CIC-IDS2017, while Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 reports precision 92.7% on CIC-IDS2017. Both values refer to the same dataset and metric. [P1, logical p. 7, Results, EV-756336ff-001] [P2, logical p. 6, Results, EV-756336ff-006] `CLM-756336ff-020`\n\n## 7. Interpretation and analysis (AI-generated \u2014 not published findings)\n\nDraft comparison summary\n\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research objective: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Algorithms / models: \u201cAbstract We evaluate a one-dimensional convolutional neural network for network intrusion detection on the CIC-IDS2017 dataset.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured over five days.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection reports accuracy = 98% on CIC-IDS2017; precision = 97.4% on CIC-IDS2017; F1-score = 97.1% on CIC-IDS2017.\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Limitations: \u201cLimitations Results are obtained on a single dataset (CIC-IDS2017) and are not tested for cross-dataset generalisation.\u201d\n- Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Research gaps: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Research objective: \u201cFixture Year: 2024 > **CONTROLLED SYNTHETIC FIXTURE.** This document was written for ScholarLens AI verification testing. > It is **not** a published research paper and must never be cited as one. > It deliberately reports an accuracy that conflicts with Synthetic Study A on the same dataset and metric, > in order to demonstrate contradiction handling.\u201d\n\nNo interpretive claim was approved. All statements above are restatements of reported results.\n\n\n## 8. Methodological differences\n\n- **Dataset** differs across papers: P1 \u2014 Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection evaluates on CIC-IDS2017: \u201cDataset All experiments use the CIC-IDS2017 dataset, which contains approximately 2,830,000 network flows captured \u2026 P2 \u2014 Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 evaluates on CIC-IDS2017: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d\n\n- **Methodology** differs across papers: P1 \u2014 Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection uses CNN: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score\u2026 P2 \u2014 Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 uses random forest: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.\u2026\n\n- **Experimental setup** differs across papers: P1 \u2014 Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Experimental setup: \u201cThe data is split into 80 percent training and 20 percent testing.\u201d P2 \u2014 Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Experimental setup: \u201cDataset The experiments use the CIC-IDS2017 dataset with 2,401,553 flows after cleaning, split 80/20 into training and test data.\u201d\n\n- **Comparability** (evaluation_metrics) \u2014 not directly comparable: Different evaluation metrics are reported (accuracy, precision), so the values measure different things.\n\n- **Comparability** (reported_results) \u2014 not directly comparable: Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things.\n\n## 9. Reported experimental results\n\n| Paper | Metric | Value | Unit | Dataset | Evaluation context | Evidence |\n| --- | --- | --- | --- | --- | --- | --- |\n| P1 | accuracy | 98 | % | CIC-IDS2017 | ## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on th\u2026 | [P1, logical p. 7, Results, EV-756336ff-001] |\n| P1 | precision | 97.4 | % | CIC-IDS2017 | ## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on th\u2026 | [P1, logical p. 7, Results, EV-756336ff-001] |\n| P1 | F1-score | 97.1 | % | CIC-IDS2017 | ## 6. Results The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on th\u2026 | [P1, logical p. 7, Results, EV-756336ff-001] |\n| P2 | precision | 92.7 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P2 | accuracy | 91.2 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P2 | recall | 88.4 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P1 | accuracy | 91.2 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n| P1 | precision | 92.7 | % | CIC-IDS2017 | ## 5. Results On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for\u2026 | [P2, logical p. 6, Results, EV-756336ff-006] |\n\n## 10. Comparability assessment\n\n| Dimension | Classification | Reason |\n| --- | --- | --- |\n| evaluation_metrics | Not directly comparable | Different evaluation metrics are reported (accuracy, precision), so the values measure different things. |\n| reported_results | Not directly comparable | Different evaluation metrics are reported (F1-score, accuracy, precision, recall), so the values measure different things. |\n\n## 11. Contradictory or unsupported findings\n\n**Contradictions detected (both sources preserved, neither chosen arbitrarily):**\n- Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99) \u2014 evidence: [P1, logical p. 7, Results, EV-756336ff-001], [P2, logical p. 6, Results, EV-756336ff-006]\n- Conflicting precision values on cic-ids2017: 97.4 (paper-29ffb7b84c63), 92.7 (paper-cfb70275fb99) \u2014 evidence: [P1, logical p. 7, Results, EV-756336ff-001], [P2, logical p. 6, Results, EV-756336ff-006]\n\n**Claims that did not pass verification:**\n- `CLM-756336ff-006` \u2014 **CONTRADICTORY** \u2014 Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.\n  - Original statement: Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d\n- `CLM-756336ff-015` \u2014 **CONTRADICTORY** \u2014 Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.\n  - Original statement: Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d\n- `CLM-756336ff-021` \u2014 **UNSUPPORTED** \u2014 Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).\n  - Original statement: Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.\n\n## 12. Research gaps\n\nNo dimension was entirely missing from the retrieved evidence.\n\n## 13. Limitations\n\n- Findings are limited to the passages retrieved from the indexed documents; absence of evidence is not evidence of absence.\n- Reported values are reproduced as stated by the authors; this system does not re-run experiments.\n- Comparisons are only as reliable as the reported evaluation conditions (dataset, split, metric definition, class balance).\n- Verification is rule-based plus (optionally) an LLM second opinion; it reduces but cannot eliminate the risk of misreading an author's intent.\n- Embedding backend used for this run: sentence-transformers. Different backends change retrieval ranking.\n- Evidence limitation: Dimensions without retrieved evidence: Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection: Research objective, Proposed methodology, Algorithms / models, Experimental setup, Research gaps\n- **This run includes controlled synthetic fixtures.** They are labelled and must not be cited as published research.\n\n## 14. Human review status\n\nNo human review was required for this run; all included claims passed verification.\n\n## 15. Conclusion\n\nAcross the 2 selected papers, 18 verified published finding(s) are reported in Section 6 and their sources are listed in Section 16. Because the reported results were produced under different experimental conditions, this report does not rank the methods; it reports what each paper states and flags the differences.\n\n## 16. References and citations\n\n**Papers**\n\n- [P1] Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection. A. Fixture, B. Fixture. 2024. \n  - \u26a0 Controlled synthetic fixture created for verification testing \u2014 not published research.\n- [P2] Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017. E. Fixture. 2024. \n  - \u26a0 Controlled synthetic fixture created for verification testing \u2014 not published research.\n\n**Evidence passages**\n\n| Evidence | Paper | PDF page | Section | Retrieval score | Chunk |\n| --- | --- | --- | --- | --- | --- |\n| EV-756336ff-001 | P1 | 7 | Results | 0.752 | paper-29ffb7b84c63-p7-c0 |\n| EV-756336ff-002 | P1 | 10 | Conclusion | 0.605 | paper-29ffb7b84c63-p10-c0 |\n| EV-756336ff-003 | P1 | 5 | Dataset | 0.587 | paper-29ffb7b84c63-p5-c0 |\n| EV-756336ff-004 | P1 | 2 | Abstract | 0.584 | paper-29ffb7b84c63-p2-c0 |\n| EV-756336ff-005 | P1 | 9 | Limitations | 0.574 | paper-29ffb7b84c63-p9-c0 |\n| EV-756336ff-006 | P2 | 6 | Results | 0.736 | paper-cfb70275fb99-p6-c0 |\n| EV-756336ff-007 | P2 | 9 | Conclusion | 0.735 | paper-cfb70275fb99-p9-c0 |\n| EV-756336ff-008 | P2 | 2 | Abstract | 0.631 | paper-cfb70275fb99-p2-c0 |\n| EV-756336ff-009 | P2 | 1 | not detected | 0.607 | paper-cfb70275fb99-p1-c0 |\n| EV-756336ff-010 | P2 | 4 | Dataset | 0.594 | paper-cfb70275fb99-p4-c0 |\n\n## 17. Verification audit summary\n\n| Verification status | Claims |\n| --- | --- |\n| VERIFIED | 18 |\n| PARTIALLY SUPPORTED | 0 |\n| UNSUPPORTED | 1 |\n| CONTRADICTORY | 2 |\n| NOT COMPARABLE | 0 |\n| HUMAN REVIEW REQUIRED | 0 |\n\n**Deterministic checks executed:** citation_resolution, contradiction_detection, interpretation_label, numeric_presence, page_reference, support_overlap.\n**Final citation integrity check:** passed (0 citations resolved).\n\n**Claims rejected (with reasons):**\n\n| Claim | Status | Reason | Original statement | Suggested correction |\n| --- | --- | --- | --- | --- |\n| CLM-756336ff-006 | CONTRADICTORY | Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily. | Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1\u2026 | \u2014 |\n| CLM-756336ff-015 | CONTRADICTORY | Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily. | Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for bina\u2026 | \u2014 |\n| CLM-756336ff-021 | UNSUPPORTED | Interpretive claim has no meaningful connection to its cited passages (lexical support 4%). | Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions\u2026 | \u2014 |\n\nRun metadata: provider `deterministic offline engine (no LLM)`, embeddings `sentence-transformers`, revision cycles `0`, retrieval attempts `1`, started `2026-12-07T12:13:19+00:00`.\n",
+  "integrity": {},
+  "agent_logs": [
+    {
+      "log_id": "LOG-a2ffb48552",
+      "run_id": "RUN-756336ff62",
+      "agent": "Request Validator",
+      "status": "success",
+      "started_at": "2026-12-07T12:13:19+00:00",
+      "duration_ms": 2,
+      "input_summary": "query='Compare the reported accuracy of the selected studies on CIC-IDS2017.' papers=2 mode=compare",
+      "output_summary": "validated (2 indexed papers)",
+      "evidence_ids": [],
+      "routing_decision": null,
+      "revision_count": 0,
+      "details": {
+        "errors": [],
+        "warnings": [
+          "This run includes controlled synthetic fixtures; they are labelled and are not published research."
+        ]
+      }
+    },
+    {
+      "log_id": "LOG-ce5cae903f",
+      "run_id": "RUN-756336ff62",
+      "agent": "Retrieval Agent",
+      "status": "success",
+      "started_at": "2026-12-07T12:13:20+00:00",
+      "duration_ms": 399,
+      "input_summary": "query='Compare the reported accuracy of the selected studies on CIC-IDS2017.' papers=2 attempt=1 planner=deterministic query planner (offline engine)",
+      "output_summary": "10 passages from 2/2 papers (attempt 1); sections: Abstract, Conclusion, Dataset, Limitations, Results",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-003",
+        "EV-756336ff-004",
+        "EV-756336ff-005",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-008",
+        "EV-756336ff-009",
+        "EV-756336ff-010"
+      ],
+      "routing_decision": null,
+      "revision_count": 0,
+      "details": {
+        "queries": [
+          "Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "research objective problem statement aim contribution Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "proposed methodology approach framework algorithm model Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "algorithm classifier neural network architecture Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "dataset data collection benchmark corpus Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "experimental setup training testing split environment hyperparameters Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "evaluation metrics accuracy precision recall f1 score false positive Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "reported results accuracy detection rate performance table Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "limitations drawbacks weaknesses threats to validity Compare the reported accuracy of the selected studies on CIC-IDS2017.",
+          "future work open challenges research gaps not addressed Compare the reported accuracy of the selected studies on CIC-IDS2017."
+        ],
+        "planner": "deterministic query planner (offline engine)",
+        "per_paper_counts": {
+          "paper-29ffb7b84c63": 5,
+          "paper-cfb70275fb99": 5
+        },
+        "missing_papers": [],
+        "warnings": [
+          "Dimensions without retrieved evidence: Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection: Research objective, Proposed methodology, Algorithms / models, Experimental setup, Research gaps"
+        ],
+        "attempt": 1,
+        "synthetic_evidence": true
+      }
+    },
+    {
+      "log_id": "LOG-74fbde5abe",
+      "run_id": "RUN-756336ff62",
+      "agent": "Analysis Agent",
+      "status": "success",
+      "started_at": "2026-12-07T12:13:20+00:00",
+      "duration_ms": 13,
+      "input_summary": "evidence=10 papers=2 revision=0 feedback=none",
+      "output_summary": "21 draft claims (20 published, 1 interpretation, 0 corrected)",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-001",
+        "EV-756336ff-004",
+        "EV-756336ff-004",
+        "EV-756336ff-003",
+        "EV-756336ff-003",
+        "EV-756336ff-005",
+        "EV-756336ff-003",
+        "EV-756336ff-005",
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-001",
+        "EV-756336ff-004",
+        "EV-756336ff-005",
+        "EV-756336ff-001",
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-009",
+        "EV-756336ff-006",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-010",
+        "EV-756336ff-009",
+        "EV-756336ff-010",
+        "EV-756336ff-006",
+        "EV-756336ff-006",
+        "EV-756336ff-008",
+        "EV-756336ff-006",
+        "EV-756336ff-008",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-009",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "routing_decision": null,
+      "revision_count": 0,
+      "details": {
+        "comparative_claims": [
+          "CLM-756336ff-019",
+          "CLM-756336ff-020",
+          "CLM-756336ff-021"
+        ],
+        "corrected_claim_texts": [],
+        "matrix_dimensions": [
+          "objective",
+          "methodology",
+          "algorithms",
+          "dataset",
+          "experimental_setup",
+          "evaluation_metrics",
+          "reported_results",
+          "limitations",
+          "research_gap"
+        ],
+        "fault_injections": []
+      }
+    },
+    {
+      "log_id": "LOG-02bc249a2c",
+      "run_id": "RUN-756336ff62",
+      "agent": "Verification Agent",
+      "status": "warning",
+      "started_at": "2026-12-07T12:13:20+00:00",
+      "duration_ms": 9,
+      "input_summary": "claims=21 evidence=10 revision=0 attempt=1",
+      "output_summary": "21 claims reviewed: VERIFIED: 18, UNSUPPORTED: 1, CONTRADICTORY: 2. Routing: ESCALATE_TO_HUMAN. 2 contradiction(s) require human review. Deterministic offline engine: semantic review limited to rule-based checks (no LLM called).",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-001",
+        "EV-756336ff-004",
+        "EV-756336ff-004",
+        "EV-756336ff-003",
+        "EV-756336ff-003",
+        "EV-756336ff-005",
+        "EV-756336ff-003",
+        "EV-756336ff-005",
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-001",
+        "EV-756336ff-004",
+        "EV-756336ff-005",
+        "EV-756336ff-001",
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-009",
+        "EV-756336ff-006",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-010",
+        "EV-756336ff-009",
+        "EV-756336ff-010",
+        "EV-756336ff-006",
+        "EV-756336ff-006",
+        "EV-756336ff-008",
+        "EV-756336ff-006",
+        "EV-756336ff-008",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-009",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "routing_decision": "ESCALATE_TO_HUMAN",
+      "revision_count": 0,
+      "details": {
+        "statuses": {
+          "VERIFIED": 18,
+          "PARTIALLY_SUPPORTED": 0,
+          "UNSUPPORTED": 1,
+          "CONTRADICTORY": 2,
+          "NOT_COMPARABLE": 0,
+          "HUMAN_REVIEW_REQUIRED": 0
+        },
+        "contradictions": [
+          {
+            "metric": "accuracy",
+            "dataset": "cic-ids2017",
+            "values": [
+              98.0,
+              91.2
+            ],
+            "claim_ids": [
+              "CLM-756336ff-006",
+              "CLM-756336ff-015"
+            ],
+            "evidence_ids": [
+              "EV-756336ff-001",
+              "EV-756336ff-006"
+            ],
+            "description": "Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99)"
+          },
+          {
+            "metric": "precision",
+            "dataset": "cic-ids2017",
+            "values": [
+              97.4,
+              92.7
+            ],
+            "claim_ids": [
+              "CLM-756336ff-006",
+              "CLM-756336ff-015"
+            ],
+            "evidence_ids": [
+              "EV-756336ff-001",
+              "EV-756336ff-006"
+            ],
+            "description": "Conflicting precision values on cic-ids2017: 97.4 (paper-29ffb7b84c63), 92.7 (paper-cfb70275fb99)"
+          }
+        ],
+        "rejected": [
+          {
+            "claim_id": "CLM-756336ff-006",
+            "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+            "original": "Synthetic Study A \u2014 Convolutional Network for Flow-Based Intrusion Detection \u2014 Evaluation metrics: \u201cResults The proposed CNN reports an accuracy of 98.0 percent, a precision of 97.4 percent, a recall of 96.8 percent and an F1-score of 97.1 percent on the CIC-IDS2017 test split.\u201d",
+            "correction": null
+          },
+          {
+            "claim_id": "CLM-756336ff-015",
+            "reason": "Contradictory evidence detected under matching conditions: Conflicting accuracy values on cic-ids2017: 98 (paper-29ffb7b84c63), 91.2 (paper-cfb70275fb99). Both values are preserved; the system does not choose one arbitrarily.",
+            "original": "Synthetic Study C \u2014 Random Forest Baseline on CIC-IDS2017 \u2014 Evaluation metrics: \u201cResults On the CIC-IDS2017 test split the random forest reports an accuracy of 91.2 percent, a precision of 92.7 percent and a recall of 88.4 percent for binary attack detection.\u201d",
+            "correction": null
+          },
+          {
+            "claim_id": "CLM-756336ff-021",
+            "reason": "Interpretive claim has no meaningful connection to its cited passages (lexical support 4%).",
+            "original": "Interpretation (not a published finding): the reported values above restate each paper's own experimental results. They do not by themselves establish that one method is better than another, because dataset, protocol and metric definitions may differ.",
+            "correction": null
+          }
+        ],
+        "semantic_review": "Deterministic offline engine: semantic review limited to rule-based checks (no LLM called).",
+        "checks": [
+          "citation_resolution",
+          "contradiction_detection",
+          "interpretation_label",
+          "numeric_presence",
+          "page_reference",
+          "support_overlap"
+        ]
+      }
+    },
+    {
+      "log_id": "LOG-c98019b0da",
+      "run_id": "RUN-756336ff62",
+      "agent": "Report Agent",
+      "status": "success",
+      "started_at": "2026-12-07T12:13:20+00:00",
+      "duration_ms": 5,
+      "input_summary": "claims=21 verified=18 provisional=True reviews=0",
+      "output_summary": "Report RPT-32e7211026 generated (29709 chars, provisional=True)",
+      "evidence_ids": [
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-001",
+        "EV-756336ff-004",
+        "EV-756336ff-004",
+        "EV-756336ff-003",
+        "EV-756336ff-003",
+        "EV-756336ff-005",
+        "EV-756336ff-003",
+        "EV-756336ff-005",
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-001",
+        "EV-756336ff-004",
+        "EV-756336ff-005",
+        "EV-756336ff-001",
+        "EV-756336ff-001",
+        "EV-756336ff-002",
+        "EV-756336ff-009",
+        "EV-756336ff-006",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-010",
+        "EV-756336ff-009",
+        "EV-756336ff-010",
+        "EV-756336ff-006",
+        "EV-756336ff-006",
+        "EV-756336ff-008",
+        "EV-756336ff-006",
+        "EV-756336ff-008",
+        "EV-756336ff-006",
+        "EV-756336ff-007",
+        "EV-756336ff-009",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006",
+        "EV-756336ff-001",
+        "EV-756336ff-006"
+      ],
+      "routing_decision": null,
+      "revision_count": 0,
+      "details": {
+        "report_id": "RPT-32e7211026",
+        "verified_claim_count": 18,
+        "unresolved_claims": 3,
+        "provisional": true,
+        "sections": 17
+      }
+    },
+    {
+      "log_id": "LOG-2350263ad8",
+      "run_id": "RUN-756336ff62",
+      "agent": "Human Review Node",
+      "status": "warning",
+      "started_at": "2026-12-07T12:13:20+00:00",
+      "duration_ms": 19,
+      "input_summary": "routing=ESCALATE_TO_HUMAN insufficient_evidence=False",
+      "output_summary": "1 review request(s) created; workflow paused for human decision.",
+      "evidence_ids": [],
+      "routing_decision": "ESCALATE_TO_HUMAN",
+      "revision_count": 0,
+      "details": {
+        "review_ids": [
+          "HR-021"
+        ],
+        "reason": null
+      }
+    }
+  ],
+  "revision_count": 0,
+  "retrieval_attempt_count": 1,
+  "workflow_status": "awaiting_human_review",
+  "routing": "ESCALATE_TO_HUMAN",
+  "errors": [],
+  "fault_injections": [],
+  "provisional": true,
+  "started_at": "2026-12-07T12:13:19+00:00",
+  "integrity_retry": 0
+}

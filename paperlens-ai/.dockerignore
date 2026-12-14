@@ -1,0 +1,16 @@
+.git/
+.gitignore
+.venv/
+.python*/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/uploads/
+data/chroma/
+data/runtime/
+data/*.db
+data/sample_papers/*.pdf
+docs/demonstrations/*.png
+tests/
+.env
+.env.*

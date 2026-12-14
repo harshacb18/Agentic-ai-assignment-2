@@ -1,0 +1,49 @@
+%% ScholarLens AI — system diagrams (Mermaid)
+%% Render with: mmdc -i docs/workflow.mmd -o docs/workflow.svg
+%% A pre-rendered copy of the main diagram is committed as docs/workflow.svg.
+
+flowchart TD
+    UI["Streamlit UI<br/>9 pages"] -->|query + selected papers| VAL["validate_request"]
+    VAL -->|invalid| ERR["error state / actionable message"]
+    VAL --> RET["Retrieval Agent"]
+
+    subgraph RAG["RAG pipeline"]
+        RET --> CHROMA[("ChromaDB<br/>all-MiniLM-L6-v2")]
+        CHROMA --> EVID["evidence[]<br/>page · section · score · passage"]
+        DOC["PDF / TXT / MD<br/>PyMuPDF"] --> CHUNK["recursive chunking<br/>1000 / 175"]
+        CHUNK --> CHROMA
+    end
+
+    EVID --> ANA["Analysis Agent"]
+    ANA --> CLAIMS["draft_claims[]<br/>extractive quote + numbers<br/>published vs interpretation"]
+
+    CLAIMS --> VER["Verification Agent"]
+    subgraph CHECKS["Deterministic checks (+ optional LLM second opinion)"]
+        C1["citation exists"]
+        C2["page reference valid"]
+        C3["number matches passage"]
+        C4["contradictions"]
+        C5["superiority / over-claim"]
+        C6["interpretation linkage"]
+    end
+    VER --- CHECKS
+
+    VER --> ROUTE{"decide_routing"}
+    ROUTE -->|APPROVE| REP["Report Agent"]
+    ROUTE -->|REQUEST_REVISION<br/>revision_count < max| ANA
+    ROUTE -->|REQUEST_MORE_EVIDENCE<br/>attempts < max| RET
+    ROUTE -->|ESCALATE_TO_HUMAN| HUM["human_review node<br/>persist state · stop"]
+
+    REP --> INTEG["integrity_check<br/>citation + claim audit"]
+    INTEG -->|pass| OUT["Markdown · PDF · CSV<br/>SQLite run record"]
+    INTEG -->|fail once| REP
+    INTEG -->|fail twice| FAIL["run marked failed"]
+
+    HUM --> REVIEW["Human Review page"]
+    REVIEW -->|exclude / accept limitation<br/>reject / request / supply source| RESUME["ResearchWorkflow.resume()"]
+    RESUME --> REP
+
+    classDef agent fill:#e6f4f1,stroke:#0b4f4a,color:#0b4f4a;
+    classDef human fill:#fff3cd,stroke:#8a6d3b,color:#664d03;
+    class RET,ANA,VER,REP agent;
+    class HUM,REVIEW,RESUME human;
